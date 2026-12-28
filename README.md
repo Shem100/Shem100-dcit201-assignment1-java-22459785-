@@ -6,7 +6,6 @@ DCIT 201 â€“ Assignment 1: Object-Oriented Programming Principles in Java
 
 ### **Name:** AGYEKUM MICHEAL SHEM
 ### **Student ID:** 22459785 
-**Public GitHub repository:** [Paste your repository URL here]
 
 This repository contains my solutions to the four questions in the DCIT 201 Programming I assignment. I have kept the programs in separate folders so that each question can be compiled and tested independently.
 
